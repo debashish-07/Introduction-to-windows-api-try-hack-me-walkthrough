@@ -1,0 +1,63 @@
+TASK 1
+NO ANSWER NEEDED
+
+TASK 2
+Q1) Does a process in the user mode have direct hardware access? (Y/N)
+    N
+Q2) Does launching an application as an administrator open the process in kernel mode? (Y/N)
+    N
+
+TASK 3
+Q1) What header file imports and defines the User32 DLL and structure?
+    WINUSER.H
+Q2) What parent header file contains all other required child and core header files?
+    WINDOWS.H
+
+TASK 4
+Q1) What overarching namespace provides P/Invoke to .NET?
+    system
+Q2) What memory protection solution obscures the process of importing API calls?
+    ASLR
+
+TASK 5
+Q1) Which character appended to an API call represents an ANSI encoding?
+    A
+Q2) Which character appended to an API call represents extended functionality?
+    Ex
+Q3) What is the memory allocation type of 0x00080000 in the VirtualAlloc API call?
+    MEM_RESET
+
+TASK 6
+Q1) Do you need to define a structure to use API calls in C? (Y/N)
+    N
+
+TASK 7
+Q1) What method is used to import a required DLL?
+    DllImport
+Q2) What type of method is used to reference the API call to obtain a struct?
+    External
+
+TASK 8
+Q1) Which API call returns the address of an exported DLL function?
+    GetProcAddress
+Q2) Which API call imports a specified DLL into the address space of the calling process?
+    LoadLibrary
+
+TASK 9) 
+Q1) What Win32 API call is used to obtain a pseudo handle of our current process in the keylogger sample?
+    GetCurrentProcess
+Q2) What Win32 API call is used to set a hook on our current process in the keylogger sample?
+    SetWindowsHookEx
+Q3) What Win32 API call is used to obtain a handle from the pseudo handle in the keylogger sample?
+    GetModuleHandle
+Q4) What Win32 API call is used unset the hook on our current process in the keylogger sample?
+    UnhookWindowsHookEx
+Q5) What Win32 API call is used to allocate memory for the size of the shellcode in the shellcode launcher sample?
+    VirtualAlloc
+Q6) What native method is used to write shellcode to an allocated section of memory in the shellcode launcher sample?
+    Marshal.Copy
+Q7) What Win32 API call is used to create a new execution thread in the shellcode launcher sample?
+    CreateThread
+Q8) What Win32 API call is used to wait for the thread to exit in the shellcode launcher sample?
+    WaitForSingleObject
+
